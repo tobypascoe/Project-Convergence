@@ -160,7 +160,7 @@ public class PlayerInventory : MonoBehaviour
         {
             return;
         }
-        currentHeldItem = Instantiate(itemDB.GetItem(inventory[activeHotbarSlot].data.id).prefab, hand);
+        currentHeldItem = Instantiate(itemDB.GetItem(inventory[activeHotbarSlot].data.id).heldPrefab, hand);
         currentHeldItem.transform.localScale = inventory[activeHotbarSlot].data.handScale;
     }
 

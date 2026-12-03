@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 483e0fdc05478864295fd642758a82f3, type: 3}
+  m_Name: Storage Crate
+  m_EditorClassIdentifier: 
+  recipe:
+  - data: {fileID: 11400000, guid: 6db62ed69926e624da3de140880169d0, type: 2}
+    amount: 0
+  - data: {fileID: 0}
+    amount: 0
+  result: {fileID: 11400000, guid: d694a239cfd13a04485c84b2c6dbc9e8, type: 2}
