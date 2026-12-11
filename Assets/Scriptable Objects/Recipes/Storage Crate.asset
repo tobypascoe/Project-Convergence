@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   recipe:
   - data: {fileID: 11400000, guid: 6db62ed69926e624da3de140880169d0, type: 2}
-    amount: 0
-  - data: {fileID: 0}
-    amount: 0
+    amount: 1
+  - data: {fileID: 11400000, guid: c1b8cf318424702479466e7c03889927, type: 2}
+    amount: 1
   result: {fileID: 11400000, guid: d694a239cfd13a04485c84b2c6dbc9e8, type: 2}

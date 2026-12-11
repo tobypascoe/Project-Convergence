@@ -10,9 +10,11 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 483e0fdc05478864295fd642758a82f3, type: 3}
-  m_Name: Crafting Bench
+  m_Name: Crafting Station
   m_EditorClassIdentifier: 
   recipe:
-  - data: {fileID: 0}
-    amount: 0
-  result: {fileID: 0}
+  - data: {fileID: 11400000, guid: 6db62ed69926e624da3de140880169d0, type: 2}
+    amount: 2
+  - data: {fileID: 11400000, guid: c1b8cf318424702479466e7c03889927, type: 2}
+    amount: 1
+  result: {fileID: 11400000, guid: 34540173a5a5c374b92f2f521f815824, type: 2}

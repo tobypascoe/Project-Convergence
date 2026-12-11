@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Wooden Planks
   m_EditorClassIdentifier: 
   recipe:
-  - data: {fileID: 0}
-    amount: 0
-  result: {fileID: 0}
+  - data: {fileID: 11400000, guid: 2aab5061b93bd68499451d1c6aedca1f, type: 2}
+    amount: 1
+  result: {fileID: 11400000, guid: 6db62ed69926e624da3de140880169d0, type: 2}
